@@ -1,5 +1,7 @@
 # P5.2: Single-origin Render portfolio demo
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 The **public portfolio demo** is deployed at **[https://pawtrack-demo.onrender.com/](https://pawtrack-demo.onrender.com/)**. This is not a production service. Never enter real applicant/contact/medical data. Anyone can use the documented fake STAFF/ADOPTER accounts; account ownership separates demo personas, not individual visitors sharing those credentials.
 
 ## Hosted verification

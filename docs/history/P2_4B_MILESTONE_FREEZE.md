@@ -1,5 +1,7 @@
 # P2.4b — Milestone freeze verification
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Completed 2026-09-10. P1/P2 is ready for freeze review. No later phase has been started. The changes are limited to temperature presentation, targeted PostgreSQL verification, portfolio-facing cleanup and reproducible live-demo checks.
 
 ## Files changed (18)

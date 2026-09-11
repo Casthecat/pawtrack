@@ -1,5 +1,7 @@
 # P4.2 route inventory — recorded before security changes
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Inspected every controller mapping, WebConfig media/CORS mappings, Spring Security auth handlers, actuator configuration and springdoc dependency. Classifications describe the intended P4.2 boundary, not P4.1's former permit-all state.
 
 ## CatController

@@ -1,5 +1,7 @@
 # P3.2 — Complete Typed Status Migration
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Completed and verified on 2026-09-10 on `feat/p3-status-model`. P1/P2 remains frozen at `v1.0-portfolio-core`; [P3.1](P3_1_TYPED_CAT_STATUS.md) remains an unchanged historical record of the transitional implementation. Work stops at P3.2.
 
 ## 1. Legacy usages discovered

@@ -1,5 +1,7 @@
 # P3.2 status usage inventory and decisions
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Recorded before implementation, starting from a clean `feat/p3-status-model` worktree. P3.1 remains documented separately.
 
 - Backend CatResponse/CatDetailResponse contain the outgoing String status. CatMapper collapses the typed fields for both responses. CatController exposes the old PATCH, UpdateCatStatusRequest validates its strings, and CatService translates them with an adopted-cat guard. No frontend caller uses that PATCH; remove all three unused pieces without adding a health-edit endpoint.

@@ -1,5 +1,7 @@
 # P4 authorization freeze — P4.4 quality report
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Verified 2026-09-10. **P4 is frozen at the implementation and evidence boundary recorded here.** No later product phase is started. Existing uncommitted P4.2/P4.3 work was preserved; no commit, Git tag, deployment or normal development-database migration was performed by P4.4.
 
 ## 1. Final route inventory

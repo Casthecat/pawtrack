@@ -1,5 +1,7 @@
 # P3.1 — Typed Cat Status Backend Migration
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Completed and verified on 2026-09-10 on `feat/p3-status-model`. P1/P2 remains frozen at `v1.0-portfolio-core`. This change stops at P3.1: no frontend migration or legacy-column removal.
 
 ## 1. Previous production usage inventory

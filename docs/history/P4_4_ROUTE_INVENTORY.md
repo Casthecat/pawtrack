@@ -1,5 +1,7 @@
 # P4 final route inventory
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Re-inspected all eight controllers, WebConfig, auth filters, actuator and springdoc configuration after P4.3, before P4.4 security changes. GET classifications also allow HEAD. Numeric entity path variables are explicitly constrained in the security allowlist so a future literal endpoint under `/api/cats` does not inherit public access.
 
 ## PUBLIC

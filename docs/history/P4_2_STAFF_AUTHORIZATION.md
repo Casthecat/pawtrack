@@ -1,5 +1,7 @@
 # P4.2 Staff Authorization and Authentication UI — quality report
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Verified 2026-09-10 on `feat/p4-auth`. P4.2 implements STAFF authorization and SPA session authentication. It does not complete application ownership or production security. No migration, domain redesign, Cat lock change, registration or staff-action attribution was introduced.
 
 ## 1. Complete route inventory and classification

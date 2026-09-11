@@ -1,5 +1,7 @@
 # P5.1: Continuous Integration
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 P5.1 adds only `.github/workflows/ci.yml`, this report, and a short README CI section/status badge. Application code, security configuration, test logic, Playwright configuration, dependencies and migrations V1–V10 are unchanged.
 
 ## Workflow and triggers

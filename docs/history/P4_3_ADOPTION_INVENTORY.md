@@ -1,5 +1,7 @@
 # P4.3 pre-change adoption inventory
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Recorded before P4.3 code changes, 2026-09-10. P4.2 changes are present in the working tree and are preserved.
 
 - Entity: AdoptionApplication has id, required lazy Cat, adopterName (120), adopterEmail (200), status, notes, createdAt and updatedAt. There is no account relation. V2 creates the table and Cat FK; V4 adds updatedAt and non-unique status/date and cat/status indexes. V9 creates UserAccount independently. No email uniqueness constraint exists on applications.

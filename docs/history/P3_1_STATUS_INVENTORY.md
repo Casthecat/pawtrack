@@ -1,5 +1,7 @@
 # P3.1 pre-implementation Cat status inventory
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Recorded before implementation on branch `feat/p3-status-model`, with a clean worktree and tag `v1.0-portfolio-core` present. Scope includes production Java, all tests, migrations, demo initialization and the frontend-facing contract. The following describes the old implementation, not the completed P3.1 model.
 
 ## All production Cat status usages

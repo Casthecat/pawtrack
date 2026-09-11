@@ -1,5 +1,7 @@
 # P4.1 — Identity and Session Authentication Foundation
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Completed on 2026-09-10 on `feat/p4-auth`, created from the clean completed P3 branch because the requested P4 branch did not yet exist locally. P1/P2 remains frozen at `v1.0-portfolio-core`. P4.1 provides authentication infrastructure only. Business authorization and application ownership are not implemented.
 
 ## 1. Files changed

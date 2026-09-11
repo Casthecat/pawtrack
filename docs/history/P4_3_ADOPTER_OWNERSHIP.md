@@ -1,5 +1,7 @@
 # P4.3 Adopter Application Ownership — quality report
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Verified 2026-09-10. Scope ends at P4.3. The existing P4.2 working-tree changes were preserved; this report describes the incremental P4.3 work. No commit, deployment or normal development-schema upgrade was performed.
 
 ## 1. Pre-change adoption ownership inventory

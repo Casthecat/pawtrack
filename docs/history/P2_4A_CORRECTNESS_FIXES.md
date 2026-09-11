@@ -1,5 +1,7 @@
 # P2.4a — Correctness fixes
 
+> Historical development record. Statements, counts and deferred work describe the recorded milestone, not the finished system. Start with the [current documentation](../../README.md#documentation) or the [archive index](README.md).
+
 Completed 2026-09-10. Scope: the four reviewed correctness fixes and focused regression coverage. P1/P2 workflows, Cat status model, alert lifecycle, care taxonomy, timeline DTO and the inherited `> 39.5` fever rule are preserved. No Flyway migrations were changed or added.
 
 ## Files changed
