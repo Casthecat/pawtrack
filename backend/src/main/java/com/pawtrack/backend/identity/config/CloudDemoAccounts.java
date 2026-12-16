@@ -17,7 +17,8 @@ import java.util.Arrays;
 @Profile("demo-cloud")
 public class CloudDemoAccounts {
     static final String ACK = "I_ACKNOWLEDGE_THIS_DATABASE_IS_DISPOSABLE";
-    private static final String DATABASE = "pawtrack_portfolio_demo(?:_[a-f0-9]{32})?";
+    // Render assigned this one exact suffix. Only isolated tests use the 32-hex form.
+    private static final String DATABASE = "pawtrack_portfolio_demo(?:_1ri3|_[a-f0-9]{32})?";
     private static final String REFUSAL = "Unsafe demo-cloud configuration; refusing known-password provisioning.";
 
     @Bean
@@ -26,7 +27,7 @@ public class CloudDemoAccounts {
         return factory -> validateConfiguration(environment);
     }
 
-    static void validateConfiguration(Environment environment) {
+    static String validateConfiguration(Environment environment) {
         try {
             String url = environment.getRequiredProperty("spring.datasource.url");
             URI uri = URI.create(url.substring("jdbc:".length()));
@@ -42,6 +43,7 @@ public class CloudDemoAccounts {
                     || !environment.getProperty("spring.flyway.clean-disabled", Boolean.class, true)) {
                 throw new IllegalStateException(REFUSAL);
             }
+            return uri.getPath().substring(1);
         } catch (RuntimeException failure) {
             // Do not include connection properties/passwords in the failure message.
             throw new IllegalStateException(REFUSAL);
@@ -53,11 +55,11 @@ public class CloudDemoAccounts {
     CommandLineRunner seedCloudDemoAccounts(IdentityService identity, UserAccountRepository accounts,
                                           DataSource datasource, Environment environment) {
         return args -> {
-            validateConfiguration(environment);
+            String expectedDatabase = validateConfiguration(environment);
             try (var connection = datasource.getConnection()) {
                 if (!"PostgreSQL".equals(connection.getMetaData().getDatabaseProductName())
                         || !environment.getRequiredProperty("spring.datasource.url").equals(connection.getMetaData().getURL())
-                        || connection.getCatalog() == null || !connection.getCatalog().matches(DATABASE)) {
+                        || !expectedDatabase.equals(connection.getCatalog())) {
                     throw new IllegalStateException(REFUSAL);
                 }
             }
